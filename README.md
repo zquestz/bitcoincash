@@ -2,6 +2,8 @@
 
 # BitcoinCash.org
 
+> **This repository has been sunset.** The Bitcoin Cash community website is now developed at [bchinfo/bch.info](https://github.com/bchinfo/bch.info), and both [bch.info](https://bch.info) and [bitcoincash.org](https://bitcoincash.org) serve that site. Please open new issues and pull requests there. This repository is kept for historical reference and no longer accepts changes.
+
 This is the repository for [bitcoincash.org](https://bitcoincash.org). As the Bitcoin Cash community expands, we hope that many will participate and improve this project over time.
 
 ## Build & Run the Docker Image
