@@ -21,6 +21,10 @@ spec:
         name: bitcoincash
         ports:
         - containerPort: 80
+        readinessProbe:
+          tcpSocket:
+            port: 80
+          periodSeconds: 5
         resources:
           requests:
             memory: "16Mi"
